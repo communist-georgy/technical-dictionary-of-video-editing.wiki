@@ -1,16 +1,11 @@
-<img width="1024" height="1536" alt="image" 
-     src="https://github.com/user-attachments/assets/9d69a361-3f09-4005-bb1b-42cd0b570856"
-     style="max-width: 100%; height: auto; width: auto; display: block; margin: 0 auto;">
-
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/9d69a361-3f09-4005-bb1b-42cd0b570856" />
+[![image](https://github.com/user-attachments/assets/9d69a361-3f09-4005-bb1b-42cd0b570856)](https://github.com/user-attachments/assets/9d69a361-3f09-4005-bb1b-42cd0b570856)
 
 ***
 
 `Технический словарь для монтажёров изданий «Наука Марксизм», «Диктатура Пролетариата». Организация «Рабочая Парадигма»`
 
 ***
-
-# Технический словарь монтажа
+#Технический словарь для монтажёров
 ## Интерфейс
 - [[проект]]
 - [[монтажная лента]]
